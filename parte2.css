@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    form{
+    padding: 100px;
+    width: 400px;
+    margin: 0 auto;
+    border: 1px solid #212020;
+    border-radius: 5px;
+    background-color: #fdf9f9;
+    align-items: center;
+    
+}
+ .formulario input {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+    }
+
+  

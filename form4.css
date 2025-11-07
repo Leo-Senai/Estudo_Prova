@@ -1,0 +1,112 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #000000;
+      background-image: image("imagens/capa_site.jpg");
+      color: white;
+      height: 100px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+    }
+
+    .logo {
+      width: 200px;
+    }
+
+    .menu {
+      display: flex;
+      align-items: center;
+    }
+
+    .menu a {
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    main {
+      display: flex;
+      height: calc(100vh - 80px);
+      position: relative;
+    }
+
+    .texto {
+      width: 45%;
+      padding: 80px 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: left;
+      z-index: 2;
+    }
+
+    .texto h1 {
+      font-size: 2.8em;
+      margin-bottom: 20px;
+    }
+
+    .texto p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+      line-height: 1.5em;
+    }
+
+    button {
+      border: none;
+      cursor: pointer;
+      font-size: 1em;
+      padding: 15px;
+      border-radius: 4px;
+      width: 300px;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    .login {
+      background-color: #0f79af;
+      color: white;
+    }
+
+    .gratis {
+      background-color: #0f79af;
+      color: white;
+    }
+
+    .nota {
+      font-size: 0.8em;
+      color: #ccc;
+      margin-top: 10px;
+    }
+
+    .imagem {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("/imagens/capa_site.jpg");
+      background-size: cover;
+      background-position: right center;
+      z-index: 1;
+    }
+
+    /* Degradê escuro da esquerda para a direita */
+    .imagem::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(to right, #0f171e 70%, transparent);
+      z-index: 2;
+    }

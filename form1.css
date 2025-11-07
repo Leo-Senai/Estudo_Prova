@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #ebf0f5;
+    margin: 10px;
+}
+
+form{
+    display:flex;
+    flex-wrap: wrap;
+    background-color:rgb(103, 178, 225);
+    width: 100%;
+    max-width: 300px;
+    border-radius: 20px;
+    padding: 40px 60px 20px 60px;
+    text-align: left;
+}
+
+form input, select{
+        width: 100%;
+        max-width: 600px;
+        padding: 8px;
+        border:0;
+        margin-bottom: 30px;
+    }

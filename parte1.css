@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      width: 850px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+
+    .esquerda {
+      background-size: cover;
+      color: #fff;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .esquerda img {
+      width: 450px;
+      margin-bottom: 20px;
+    }
+
+    .direita {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .logo {
+      width: 100px;
+      margin-bottom: 15px;
+    }
+
+    .formulario {
+      width: 100%;
+      max-width: 300px;
+    }
+
+    .formulario input {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+    }
+
+    .formulario button {
+      width: 100%;
+      background: #2ecc71;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 20px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    .formulario button:hover {
+      background: #25b965;
+    }
+
+    .formulario p {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .formulario label a {
+      cursor: pointer;
+      color: #2ecc71;
+      text-decoration: none;
+    }
+
+    #alternar {
+      display: none;
+    }
+
+    .cadastro {
+      display: none;
+    }
+
+    #alternar:checked ~ .direita .login {
+      display: none;
+    }
+
+    #alternar:checked ~ .direita .cadastro {
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        width: 95%;
+      }
+      .esquerda {
+        display: none;
+      }
+    }

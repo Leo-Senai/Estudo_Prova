@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: #080a0b;
+    height: 100vh;
+    width:100vw;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-grow: 1;
+   
+}
+.item{
+    background-color: rgb(252, 27, 2);
+    margin: 10px;
+    border-radius: 5px;
+    color: rgb(12, 14, 16);
+    font-size: 20px;
+    width: 100px;
+    height: 100px;
+}  
+.item6{
+    align-self: flex-end;
+    background-color: blueviolet;
+ 
+}
